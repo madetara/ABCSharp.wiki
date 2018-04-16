@@ -8,4 +8,4 @@
 * [Utility](https://github.com/madetara/ABCSharp/wiki/Utility)
 * Generators
 * IEnumerableE
-* BinaryFile
+* [BinaryFile](https://github.com/madetara/ABCSharp/wiki/BinaryFile)
