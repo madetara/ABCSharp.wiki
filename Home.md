@@ -7,5 +7,5 @@
 На данный момент библиотека представлена четырьмя классами:
 * [Utility](https://github.com/madetara/ABCSharp/wiki/Utility)
 * Generators
-* IEnumerableE
+* [IEnumerableE](https://github.com/madetara/ABCSharp/wiki/IEnumerableE)
 * [BinaryFile](https://github.com/madetara/ABCSharp/wiki/BinaryFile)
